@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code PM
+.claude/epics/
+.claude/updates/
+.claude/logs/
+ccpm/
+
+# Claude Code
+CLAUDE.md
