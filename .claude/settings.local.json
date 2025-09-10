@@ -5,7 +5,19 @@
       "Bash(gh extension:*)",
       "Bash(mkdir:*)",
       "Bash(gh repo view:*)",
-      "Bash(gh repo create:*)"
+      "Bash(gh repo create:*)",
+      "Bash(gh label list:*)",
+      "Bash(gh label create:*)",
+      "Bash(gh issue create:*)",
+      "Bash(gh issue list:*)",
+      "Bash(gh issue edit:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npx:*)",
+      "Bash(gh issue comment:*)",
+      "Bash(pnpm install)",
+      "Bash(pnpm add:*)"
     ],
     "deny": [],
     "ask": []
